@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Healthcare Chatbot</title>
+</head>
+<body>
+    <div class="container">
+        <h1>HEALTH DIAGNOSIS CHATBOT</h1>
+        <div class="chat-box">
+            <div class="bot">
+                <img src="https://img.favpng.com/6/8/6/doctor-symbol-professional-doctor-icon-design-JSu3XAWj_t.jpg">
+               <p> Hello!! How can I assist You Today?</p>
+            </div>  
+        </div>
+        <h3>Describe Your Symptoms</h3>
+        <input type="text" name="symp" id="input" placeholder="Enter Your Symptoms">
+        <div class="statusbx">
+        <div id="general" class="card"><p>🩺General</p></div>
+        <div id="emergency" class="card"><p>🚑Emergency</p></div>
+        <div id="mental" class="card"><p>🧠Mental</p></div>
+        </div>
+     <div class="actions">
+        <button class="diagnosis">Get Diagnosis</button>
+     </div>
+     <div id="output"></div>
+     </div>
+<script src="src.js"></script>
+</body>
+</html>
