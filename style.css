@@ -1,8 +1,10 @@
+/* Styles for the chat application */
 *{
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
 }
+/* Container for the chat application */
 .container{
     width: 400px;
     margin: 50px auto;
@@ -35,6 +37,7 @@ h1{
 .bot p{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+/* Input field styles */
 input{
     width: 90%;
     margin-top: 7px;
